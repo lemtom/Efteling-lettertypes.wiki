@@ -5,4 +5,4 @@
 Based on two old logomarks: https://www.eftepedia.nl/lemma/Bestand:19532606krant.jpg, https://www.eftepedia.nl/lemma/Bestand:Logo1953.jpg
 
 # Ideas
-* Italics: https://www.eftepedia.nl/lemma/Bestand:19611108krant.jpg
+* Oblique: https://www.eftepedia.nl/lemma/Bestand:19611108krant.jpg Can be achieved by doing a 15° clockwise skew.
