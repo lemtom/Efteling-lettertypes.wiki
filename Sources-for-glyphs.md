@@ -1,3 +1,5 @@
+Lots of material: https://ilibrariana.wordpress.com/2012/04/27/anton-pieck-als-tekenaar-van-heemsteedse-taferelen/
+
 # Ĳ (IJ) digraph
 Ĳ digraph was traced from [a 1952 poster](https://www.invaluable.com/auction-lot/poster-by-anton-pieck-natuurpark-de-efteling-spro-287-c-54e497ca7f).
 
