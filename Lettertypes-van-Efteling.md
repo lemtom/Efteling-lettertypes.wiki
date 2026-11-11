@@ -19,3 +19,9 @@ Logo van [Studio Dumbar](https://www.eftepedia.nl/lemma/Studio_Dumbar) in het Be
 
 ### 1990
 Logo van [Studio Uittenhout](https://www.eftepedia.nl/lemma/Studio_Uittenhout). Geen hoofdletter E meer.
+
+
+## Bordjes
+
+### Bordtype {???}, ca. 2000
+[Dit bordje](https://www.eftepedia.nl/lemma/Bestand:Droomvlucht_niet_toegankelijk.jpg) gebruikt « ITC Zapf Chancery Italic».
